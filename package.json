@@ -1,0 +1,19 @@
+{
+  "name": "unremarkable-site-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter for small-business brochure sites: Astro, the Unremarkable framework, Pages CMS editing, GitHub Pages hosting.",
+  "engines": { "node": ">=22.23.4" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/build-images.mjs && astro build",
+    "images": "node scripts/build-images.mjs",
+    "preview": "astro preview",
+    "starter": "node scripts/use-starter.mjs",
+    "sync-framework": "cp ../\"Design System\"/Code/framework/dist/unremarkable.min.css public/unremarkable/unremarkable.css && cp ../\"Design System\"/Code/framework/dist/unremarkable.js public/unremarkable/unremarkable.js && mkdir -p public/unremarkable/icons && cp ../\"Design System\"/Code/framework/dist/icons/* public/unremarkable/icons/"
+  },
+  "dependencies": {
+    "astro": "7.4.13"
+  }
+}

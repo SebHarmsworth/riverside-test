@@ -1,0 +1,111 @@
+{
+  "name": "Mereford Hair Studio [confirm]",
+  "tagline": "Cuts, colour and styling in Mereford [confirm]",
+  "description": "Hair appointments in Mereford for cuts, colour and styling [confirm].",
+  "logo": "",
+  "share_image": "",
+  "share_image_alt": "",
+  "nav": [
+    {
+      "label": "Services",
+      "link": "/services"
+    },
+    {
+      "label": "Prices",
+      "link": "/prices"
+    },
+    {
+      "label": "About",
+      "link": "/about"
+    },
+    {
+      "label": "News",
+      "link": "/blog"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact"
+    }
+  ],
+  "nav_button": {
+    "label": "Ask about an appointment",
+    "link": "/contact"
+  },
+  "banner": {
+    "show": false,
+    "text": "",
+    "link_label": "",
+    "link": ""
+  },
+  "contact": {
+    "email": "hello@merefordhairstudio.example",
+    "phone": "01234 000000",
+    "address": "14 Market Square, Mereford [confirm]",
+    "hours": "Tuesday to Saturday, [confirm]"
+  },
+  "business": {
+    "type": "HairSalon",
+    "street_address": "",
+    "locality": "",
+    "region": "",
+    "postal_code": "",
+    "country": "GB",
+    "latitude": "",
+    "longitude": "",
+    "hours": [],
+    "price_range": ""
+  },
+  "social": [],
+  "footer": {
+    "text": "Hair services and appointment enquiries in Mereford [confirm].",
+    "columns": [
+      {
+        "title": "Visit",
+        "links": [
+          {
+            "label": "Services",
+            "link": "/services"
+          },
+          {
+            "label": "Prices",
+            "link": "/prices"
+          }
+        ]
+      },
+      {
+        "title": "Studio",
+        "links": [
+          {
+            "label": "About",
+            "link": "/about"
+          },
+          {
+            "label": "News",
+            "link": "/blog"
+          }
+        ]
+      },
+      {
+        "title": "Information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "forms": {
+    "contact_action": "",
+    "newsletter_action": ""
+  },
+  "analytics": {
+    "goatcounter": ""
+  },
+  "credit": true
+}

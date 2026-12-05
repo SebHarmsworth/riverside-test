@@ -1,0 +1,16 @@
+---
+import Button from "../Button.astro";
+const { title, text, button, first } = Astro.props;
+const Tag = first ? "h1" : "h2";
+---
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <Tag class="cta-band-title">{title}</Tag>
+        {text && <p class="cta-band-text">{text}</p>}
+      </div>
+      <Button {...button} kind="inverse" />
+    </div>
+  </div>
+</section>

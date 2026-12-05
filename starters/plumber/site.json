@@ -1,0 +1,111 @@
+{
+  "name": "Merefield Plumbing & Heating [confirm business name]",
+  "tagline": "Plumbing and heating work in Fableford [confirm area]",
+  "description": "Plumbing and heating services in Fableford and nearby areas. [confirm services, locations and wording before publishing.]",
+  "logo": "",
+  "share_image": "",
+  "share_image_alt": "",
+  "nav": [
+    {
+      "label": "Services",
+      "link": "/services"
+    },
+    {
+      "label": "Prices",
+      "link": "/prices"
+    },
+    {
+      "label": "About",
+      "link": "/about"
+    },
+    {
+      "label": "News",
+      "link": "/blog"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact"
+    }
+  ],
+  "nav_button": {
+    "label": "Ask about a job",
+    "link": "/contact"
+  },
+  "banner": {
+    "show": false,
+    "text": "",
+    "link_label": "",
+    "link": ""
+  },
+  "contact": {
+    "email": "hello@merefield-plumbing.example",
+    "phone": "01234 000000",
+    "address": "1 Example Street, Fableford, AB1 2CD [confirm address]",
+    "hours": "[confirm opening hours and emergency availability]"
+  },
+  "business": {
+    "type": "Plumber",
+    "street_address": "",
+    "locality": "",
+    "region": "",
+    "postal_code": "",
+    "country": "GB",
+    "latitude": "",
+    "longitude": "",
+    "hours": [],
+    "price_range": ""
+  },
+  "social": [],
+  "footer": {
+    "text": "Plumbing and heating work, explained before it starts. [confirm this describes the business]",
+    "columns": [
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Services",
+            "link": "/services"
+          },
+          {
+            "label": "Prices",
+            "link": "/prices"
+          }
+        ]
+      },
+      {
+        "title": "About",
+        "links": [
+          {
+            "label": "About us",
+            "link": "/about"
+          },
+          {
+            "label": "News",
+            "link": "/blog"
+          }
+        ]
+      },
+      {
+        "title": "Information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "forms": {
+    "contact_action": "",
+    "newsletter_action": ""
+  },
+  "analytics": {
+    "goatcounter": ""
+  },
+  "credit": true
+}

@@ -1,0 +1,22 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import PostCard from "../../components/PostCard.astro";
+const posts = (await getCollection("posts", (p) => !p.data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base title="News" description="News from the workshop.">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1 class="title is-2">News</h1>
+        <p class="subtitle is-5">Opening times, new services and things worth knowing about your bike.</p>
+      </div>
+      {posts.length === 0 ? <p>No news yet.</p> : (
+        <div class="columns is-multiline">
+          {posts.map((post) => <div class="column is-one-third-desktop is-half-tablet"><PostCard post={post} level="h2" /></div>)}
+        </div>
+      )}
+    </div>
+  </section>
+</Base>

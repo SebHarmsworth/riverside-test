@@ -1,0 +1,19 @@
+---
+import SectionHead from "../SectionHead.astro";
+const { title, items = [], first } = Astro.props;
+---
+<section class="section">
+  <div class="container">
+    <SectionHead title={title} first={first} />
+    <div class="columns is-multiline">
+      {items.map((t: any) => (
+        <div class="column">
+          <figure class="quote">
+            <blockquote>{t.quote}</blockquote>
+            <figcaption><strong>{t.name}</strong>{t.role && <>, {t.role}</>}</figcaption>
+          </figure>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

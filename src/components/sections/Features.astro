@@ -1,0 +1,24 @@
+---
+import SectionHead from "../SectionHead.astro";
+const { title, intro, columns = "3", items = [], first } = Astro.props;
+const width = { "2": "is-half", "3": "is-one-third", "4": "is-one-quarter" }[columns as "2" | "3" | "4"];
+const Item = first ? "h2" : "h3";
+---
+<section class="section">
+  <div class="container">
+    <SectionHead title={title} intro={intro} first={first} />
+    <div class="columns is-multiline">
+      {items.map((item: any) => (
+        <div class:list={["column", width]}>
+          <div class="feature">
+            <Item class="feature-title">
+              {item.colour && <span class:list={["dot", `dot-${item.colour}`]} aria-hidden="true"></span>}
+              {item.title}
+            </Item>
+            {item.text && <p class="feature-text">{item.text}</p>}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

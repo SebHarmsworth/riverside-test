@@ -1,0 +1,111 @@
+{
+  "name": "The Example Cup Café [confirm business name]",
+  "tagline": "Coffee, breakfast and lunch in Exampleton [confirm business name, location and offer]",
+  "description": "[confirm: describe the café's main menu and opening times]",
+  "logo": "",
+  "share_image": "",
+  "share_image_alt": "",
+  "nav": [
+    {
+      "label": "Menu",
+      "link": "/services"
+    },
+    {
+      "label": "Prices",
+      "link": "/prices"
+    },
+    {
+      "label": "About",
+      "link": "/about"
+    },
+    {
+      "label": "News",
+      "link": "/blog"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact"
+    }
+  ],
+  "nav_button": {
+    "label": "Contact the café",
+    "link": "/contact"
+  },
+  "banner": {
+    "show": false,
+    "text": "[confirm: short notice and the dates it applies]",
+    "link_label": "Opening times",
+    "link": "/contact"
+  },
+  "contact": {
+    "email": "hello@examplecup.example [confirm contact email]",
+    "phone": "01234 000000 [confirm contact phone]",
+    "address": "1 Market Square, Exampleton EX0 0EX [confirm business address]",
+    "hours": "[confirm: opening days and hours]"
+  },
+  "business": {
+    "type": "CafeOrCoffeeShop",
+    "street_address": "",
+    "locality": "",
+    "region": "",
+    "postal_code": "",
+    "country": "GB",
+    "latitude": "",
+    "longitude": "",
+    "hours": [],
+    "price_range": ""
+  },
+  "social": [],
+  "footer": {
+    "text": "Coffee and lunch in Exampleton. [confirm business name, location and offer]",
+    "columns": [
+      {
+        "title": "Visit",
+        "links": [
+          {
+            "label": "Menu",
+            "link": "/services"
+          },
+          {
+            "label": "Prices",
+            "link": "/prices"
+          }
+        ]
+      },
+      {
+        "title": "The café",
+        "links": [
+          {
+            "label": "About",
+            "link": "/about"
+          },
+          {
+            "label": "News",
+            "link": "/blog"
+          }
+        ]
+      },
+      {
+        "title": "Information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "forms": {
+    "contact_action": "",
+    "newsletter_action": ""
+  },
+  "analytics": {
+    "goatcounter": ""
+  },
+  "credit": true
+}

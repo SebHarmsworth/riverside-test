@@ -1,0 +1,401 @@
+# Pages CMS configuration (https://pagescms.org/docs/configuration/).
+# Field names match src/content.config.ts and src/data/site.json. Change both together.
+
+media:
+  input: public/images
+  output: /images
+  categories: [image]
+  rename: safe
+
+components:
+  link:
+    type: object
+    fields:
+      - { name: label, type: string, label: Button text }
+      - { name: link, type: string, label: Link, description: "A page on this site, such as /contact, or a full web address." }
+
+  hero:
+    type: object
+    label: Hero
+    fields:
+      - { name: eyebrow, type: string, label: Small text above the title }
+      - { name: title, type: string, required: true }
+      - { name: text, type: text }
+      - { name: primary, component: link, label: Main button }
+      - { name: secondary, component: link, label: Second button }
+      - { name: image, type: image, description: "A landscape photo, JPEG, about 1600 × 1200 pixels and under 5 MB. It is cropped to 4:3, so keep the subject near the middle." }
+      - { name: image_alt, type: string, label: Image description, description: "Describe what the photo shows for people who can't see it, such as A bowl of soup on the counter. Don't start with Photo of. Leave empty if it adds nothing to the text." }
+      - name: style
+        type: select
+        default: plain
+        options: { values: [{ value: plain, label: Plain }, { value: ink, label: Dark band }] }
+
+  features:
+    type: object
+    label: Features
+    fields:
+      - { name: title, type: string }
+      - { name: intro, type: text }
+      - name: columns
+        type: select
+        default: "3"
+        options: { values: ["2", "3", "4"] }
+      - name: items
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title}" } }
+        fields:
+          - { name: title, type: string, required: true }
+          - { name: text, type: text }
+          - name: colour
+            type: select
+            label: Dot colour
+            options: { values: [plum, coral, mustard, teal] }
+
+  steps:
+    type: object
+    label: Steps
+    fields:
+      - { name: title, type: string }
+      - { name: intro, type: text }
+      - name: items
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{index}. {title}" } }
+        fields:
+          - { name: title, type: string, required: true }
+          - { name: text, type: text }
+
+  text:
+    type: object
+    label: Text
+    fields:
+      - { name: title, type: string }
+      - { name: body, type: rich-text, options: { format: html } }
+      - name: width
+        type: select
+        default: narrow
+        options: { values: [{ value: narrow, label: Narrow (easier to read) }, { value: normal, label: Full width }] }
+
+  media:
+    type: object
+    label: Text and image
+    fields:
+      - { name: title, type: string }
+      - { name: body, type: rich-text, options: { format: html } }
+      - { name: image, type: image, description: "A landscape photo, JPEG, about 1600 × 1200 pixels and under 5 MB. It is cropped to 4:3, so keep the subject near the middle." }
+      - { name: image_alt, type: string, label: Image description, description: "Describe what the photo shows for people who can't see it, such as A bowl of soup on the counter. Don't start with Photo of. Leave empty if it adds nothing to the text." }
+      - name: image_side
+        type: select
+        default: right
+        options: { values: [left, right] }
+      - { name: button, component: link, label: Button }
+
+  pricing:
+    type: object
+    label: Prices
+    fields:
+      - { name: title, type: string }
+      - { name: intro, type: text }
+      - name: plans
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name}: {price}" } }
+        fields:
+          - { name: name, type: string, required: true }
+          - { name: price, type: string, required: true, description: "Include the currency, such as £60." }
+          - { name: period, type: string, description: "Optional, such as per month." }
+          - { name: description, type: text }
+          - { name: features, type: string, list: true, label: What's included }
+          - { name: button, component: link, label: Button }
+          - { name: highlight, type: boolean, label: Highlight this one }
+
+  team:
+    type: object
+    label: Team
+    fields:
+      - { name: title, type: string }
+      - { name: intro, type: text }
+      - name: people
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name}" } }
+        fields:
+          - { name: name, type: string, required: true }
+          - { name: role, type: string }
+          - { name: bio, type: text, label: One line about them }
+          - { name: photo, type: image, description: "A square head-and-shoulders photo, JPEG, about 800 × 800 pixels and under 4 MB. Ask the person before you use it." }
+
+  testimonials:
+    type: object
+    label: Testimonials
+    fields:
+      - { name: title, type: string }
+      - name: items
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{name}" } }
+        fields:
+          - { name: quote, type: text, required: true }
+          - { name: name, type: string, required: true }
+          - { name: role, type: string }
+
+  faq:
+    type: object
+    label: Questions
+    fields:
+      - { name: title, type: string }
+      - name: items
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{question}" } }
+        fields:
+          - { name: question, type: string, required: true }
+          - { name: answer, type: text, required: true }
+
+  cta:
+    type: object
+    label: Call to action
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: text, type: text }
+      - { name: button, component: link, label: Button }
+
+  stats:
+    type: object
+    label: Numbers
+    fields:
+      - { name: title, type: string }
+      - name: items
+        type: object
+        list: { max: 4 }
+        fields:
+          - { name: value, type: string, required: true, description: "Such as 2012 or Same day." }
+          - { name: label, type: string, required: true }
+
+  logos:
+    type: object
+    label: Logos
+    fields:
+      - { name: title, type: string }
+      - name: items
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string, required: true, description: "The organisation's name. Screen readers read it out in place of the logo." }
+          - { name: image, type: image, label: Logo, description: "SVG, or a PNG with a see-through background, at least 480 pixels wide and under 1 MB. Shown 40 pixels high. Only use a logo you have permission to show." }
+          - { name: link, type: string }
+
+  contact:
+    type: object
+    label: Contact form
+    fields:
+      - { name: title, type: string }
+      - { name: text, type: text }
+      - { name: show_details, type: boolean, default: true, label: "Show phone, email and address" }
+
+  newsletter:
+    type: object
+    label: Newsletter sign-up
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: text, type: text }
+      - { name: button_label, type: string, default: Sign up }
+
+  posts:
+    type: object
+    label: Latest news
+    fields:
+      - { name: title, type: string, default: News }
+      - { name: count, type: number, default: 3, label: How many posts }
+
+  map:
+    type: object
+    label: Map
+    fields:
+      - { name: title, type: string, default: Find the shop }
+      - { name: text, type: text }
+      - { name: place, type: string, required: true, label: Address or place, description: "What to show on the map, such as 4 Mill Lane, Market Harborough LE16 0AA or the business name and town." }
+      - { name: embed_url, type: string, label: Google Maps embed code (optional), description: "For an exact pin: in Google Maps choose Share, then Embed a map, copy the HTML and paste it here. Leave empty to use the address." }
+      - { name: link, type: string, label: Google Maps link (optional), description: "Where Open Google Maps goes. Leave empty to search for the address." }
+
+  video:
+    type: object
+    label: Video
+    fields:
+      - { name: title, type: string, default: Watch the video }
+      - { name: video, type: string, required: true, label: YouTube address, description: "The video's address, such as https://www.youtube.com/watch?v=…, or its ID." }
+      - { name: caption, type: text }
+
+content:
+  - name: pages
+    label: Pages
+    icon: File01
+    type: collection
+    path: src/content/pages
+    filename: "{primary}.md"
+    view: { fields: [title], primary: title }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text, label: Search engine description, description: "One or two sentences about this page, shown in search results. Around 150 characters; make each page's different. Leave empty and Google picks text from the page." }
+      - { name: noindex, type: boolean, label: Hide from search engines, description: "For pages people only reach after doing something, such as the thank-you page." }
+      - name: sections
+        type: block
+        list: { collapsible: { collapsed: true } }
+        blocks:
+          - { name: hero, component: hero }
+          - { name: features, component: features }
+          - { name: steps, component: steps }
+          - { name: text, component: text }
+          - { name: media, component: media }
+          - { name: pricing, component: pricing }
+          - { name: team, component: team }
+          - { name: testimonials, component: testimonials }
+          - { name: faq, component: faq }
+          - { name: cta, component: cta }
+          - { name: stats, component: stats }
+          - { name: logos, component: logos }
+          - { name: contact, component: contact }
+          - { name: newsletter, component: newsletter }
+          - { name: posts, component: posts }
+          - { name: map, component: map }
+          - { name: video, component: video }
+      - { name: body, type: rich-text, label: Page text, description: Shown after the sections. Use it for long text such as privacy and terms. }
+
+  - name: posts
+    label: News
+    icon: News01
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    create: { label: Write a news post }
+    view: { fields: [title, date, draft], primary: title, default: { sort: date, order: desc } }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text, label: Summary }
+      - { name: date, type: date, required: true, options: { format: yyyy-MM-dd } }
+      - { name: author, type: string }
+      - { name: image, type: image, description: "A landscape photo, JPEG, about 1600 × 900 pixels and under 5 MB. It is cropped to 16:9, so keep the subject near the middle. Also shown when the post is shared." }
+      - { name: image_alt, type: string, label: Image description, description: "Describe what the photo shows for people who can't see it, such as A bowl of soup on the counter. Don't start with Photo of. Leave empty if it adds nothing to the text." }
+      - { name: draft, type: boolean, label: Draft (not published) }
+      - { name: body, type: rich-text }
+
+  - name: settings
+    label: Site settings
+    icon: Settings01
+    type: file
+    path: src/data/site.json
+    fields:
+      - { name: name, type: string, label: Business name, required: true }
+      - { name: tagline, type: string, label: Home page title, description: "What you do and where, such as Bike repairs in Market Harborough. Search results show it before the business name on the home page. Keep it short and true; don't list every service or town." }
+      - { name: description, type: text, label: Home page search description, description: "One or two sentences for search results and link previews, such as what you do, where, and when you're open. Around 150 characters fits most results; Google may cut longer text or pick its own. Other pages use their own description." }
+      - { name: logo, type: image, description: "SVG, or a PNG with a see-through background, at least 320 pixels wide. Shown 28 pixels high. Leave empty to show the business name instead." }
+      - { name: share_image, type: image, label: Sharing image, description: "Shown when someone shares a page that has no image of its own, such as on Facebook or WhatsApp. A landscape photo of the business or a simple card with its name, 1200 by 630 pixels, JPG or PNG. Leave empty for none." }
+      - { name: share_image_alt, type: string, label: Sharing image description, description: Describe what's in the sharing image for people who can't see it. }
+      - name: nav
+        type: object
+        label: Menu
+        list: { collapsible: { collapsed: true, summary: "{label}" } }
+        fields:
+          - { name: label, type: string, required: true }
+          - { name: link, type: string, required: true }
+      - { name: nav_button, component: link, label: Menu button }
+      - name: banner
+        type: object
+        label: Announcement banner
+        fields:
+          - { name: show, type: boolean, label: Show the banner }
+          - { name: text, type: string }
+          - { name: link_label, type: string, label: Link text }
+          - { name: link, type: string }
+      - name: contact
+        type: object
+        label: Contact details
+        fields:
+          - { name: email, type: string }
+          - { name: phone, type: string }
+          - { name: address, type: text }
+          - { name: hours, type: string, label: Opening hours }
+      - name: business
+        type: object
+        label: Business details for search engines
+        description: "Helps Google show your address and opening hours. Use the same name, address and phone as your Google Business Profile, and keep them matching Contact details. Leave the address empty to leave this out."
+        fields:
+          - name: type
+            type: select
+            label: Type of business
+            description: The closest single match. If none fits, choose Other local business.
+            default: LocalBusiness
+            options:
+              values:
+                - { value: LocalBusiness, label: Other local business }
+                - { value: Store, label: Shop (other) }
+                - { value: BikeStore, label: Bike shop }
+                - { value: ClothingStore, label: Clothes shop }
+                - { value: Florist, label: Florist }
+                - { value: HardwareStore, label: Hardware shop }
+                - { value: CafeOrCoffeeShop, label: Café or coffee shop }
+                - { value: Restaurant, label: Restaurant }
+                - { value: Bakery, label: Bakery }
+                - { value: BarOrPub, label: Pub or bar }
+                - { value: HairSalon, label: Hair salon or barber }
+                - { value: BeautySalon, label: Beauty salon }
+                - { value: NailSalon, label: Nail salon }
+                - { value: Plumber, label: Plumber }
+                - { value: Electrician, label: Electrician }
+                - { value: HVACBusiness, label: Heating engineer }
+                - { value: Locksmith, label: Locksmith }
+                - { value: HousePainter, label: Painter and decorator }
+                - { value: RoofingContractor, label: Roofer }
+                - { value: GeneralContractor, label: Builder }
+                - { value: AutoRepair, label: Garage (car repairs) }
+          - { name: street_address, type: string, label: Street address, description: "Such as 4 Mill Lane. Leave empty if customers don't come to you: never put a home address here." }
+          - { name: locality, type: string, label: Town or city }
+          - { name: region, type: string, label: County }
+          - { name: postal_code, type: string, label: Postcode }
+          - { name: country, type: string, label: Country code, default: GB, description: Two capital letters. GB for the UK. }
+          - { name: latitude, type: string, label: Latitude (optional), description: "From Google Maps: right-click the shop's front door and click the numbers to copy them. The first number, such as 52.47784. Leave both empty if unsure." }
+          - { name: longitude, type: string, label: Longitude (optional), description: "The second number, such as -0.92071." }
+          - name: hours
+            type: object
+            label: Opening hours
+            description: "Regular weekly hours, in 24-hour time, such as 08:00 and 17:30. Leave closed days out. Put holiday closures in the banner and on your Google Business Profile."
+            list: { collapsible: { collapsed: true, summary: "{opens} to {closes}" } }
+            fields:
+              - name: days
+                type: select
+                required: true
+                options: { multiple: true, values: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday] }
+              - { name: opens, type: string, required: true, label: Opens, pattern: { regex: "^([01][0-9]|2[0-3]):[0-5][0-9]$", message: "Use 24-hour time, such as 08:00." } }
+              - { name: closes, type: string, required: true, label: Closes, description: "After midnight is fine, such as 01:00.", pattern: { regex: "^([01][0-9]|2[0-3]):[0-5][0-9]$", message: "Use 24-hour time, such as 18:00." } }
+          - { name: price_range, type: string, label: Price range (optional), description: "Such as £ to ££, or £10 to £60. Leave empty if it would mislead." }
+      - name: social
+        type: object
+        label: Social links
+        list: { collapsible: { collapsed: true, summary: "{name}" } }
+        fields:
+          - { name: name, type: string, required: true }
+          - { name: url, type: string, label: Web address, required: true }
+      - name: footer
+        type: object
+        fields:
+          - { name: text, type: text }
+          - name: columns
+            type: object
+            list: { max: 4, collapsible: { collapsed: true, summary: "{title}" } }
+            fields:
+              - { name: title, type: string }
+              - name: links
+                type: object
+                list: true
+                fields:
+                  - { name: label, type: string }
+                  - { name: link, type: string }
+      - name: forms
+        type: object
+        label: Form addresses
+        description: Where forms send their answers. Leave a box empty to turn that form off. Ask your web developer before changing these.
+        fields:
+          - { name: contact_action, type: string, label: Contact form address (Formspark), description: "The form's address from Formspark, on the form's How-to tab. It looks like https://submit-form.com/ followed by the form ID. Empty: the contact page shows your phone and email instead." }
+          - { name: newsletter_action, type: string, label: Newsletter sign-up address (Buttondown), description: "https://buttondown.com/api/emails/embed-subscribe/ followed by your Buttondown username. Empty: the newsletter sign-up is hidden." }
+      - name: analytics
+        type: object
+        label: Visitor statistics
+        description: Off unless your web developer sets it up. Turning it on needs a line in your privacy notice.
+        fields:
+          - { name: goatcounter, type: string, label: GoatCounter site code, description: "Such as riversidecycles for riversidecycles.goatcounter.com. Leave empty for no statistics." }
+      - { name: credit, type: boolean, hidden: true }

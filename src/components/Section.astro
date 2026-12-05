@@ -1,0 +1,33 @@
+---
+// Renders one block from a page's `sections` list. Add a new block: make a component, add it here,
+// add its schema in src/content.config.ts and its fields in .pages.yml.
+import type { Section as S } from "../content.config";
+import Hero from "./sections/Hero.astro";
+import Features from "./sections/Features.astro";
+import Steps from "./sections/Steps.astro";
+import Text from "./sections/Text.astro";
+import Media from "./sections/Media.astro";
+import Pricing from "./sections/Pricing.astro";
+import Team from "./sections/Team.astro";
+import Testimonials from "./sections/Testimonials.astro";
+import Faq from "./sections/Faq.astro";
+import Cta from "./sections/Cta.astro";
+import Stats from "./sections/Stats.astro";
+import Logos from "./sections/Logos.astro";
+import Contact from "./sections/Contact.astro";
+import Newsletter from "./sections/Newsletter.astro";
+import Posts from "./sections/Posts.astro";
+import Map from "./sections/Map.astro";
+import Video from "./sections/Video.astro";
+
+const components = {
+  hero: Hero, features: Features, steps: Steps, text: Text, media: Media, pricing: Pricing,
+  team: Team, testimonials: Testimonials, faq: Faq, cta: Cta, stats: Stats, logos: Logos,
+  contact: Contact, newsletter: Newsletter, posts: Posts, map: Map, video: Video,
+} as const;
+
+interface Props { block: S; index: number }
+const { block, index } = Astro.props;
+const Component = components[block._block] as any;
+---
+{Component && <Component {...block} first={index === 0} />}

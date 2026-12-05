@@ -1,0 +1,24 @@
+---
+import Button from "../Button.astro";
+import { html } from "../../lib/url";
+import Img from "../Img.astro";
+import { SIZES } from "../../lib/images";
+const { title, body, image, image_alt = "", image_side = "right", button, first } = Astro.props;
+const Tag = first ? "h1" : "h2";
+---
+<section class="section">
+  <div class="container">
+    <div class:list={["columns is-vcentered is-8", { "is-image-left": image_side === "left" }]}>
+      <div class="column">
+        {title && <Tag class="title is-3">{title}</Tag>}
+        {body && <div class="content" set:html={html(body)} />}
+        <Button {...button} kind="outline" />
+      </div>
+      {image && (
+        <div class="column">
+          <Img class="block-image is-4by3" src={image} alt={image_alt} priority={first} sizes={SIZES.media} />
+        </div>
+      )}
+    </div>
+  </div>
+</section>
