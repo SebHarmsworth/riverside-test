@@ -2,20 +2,35 @@
   "name": "Riverside Cycles",
   "tagline": "Bike repairs and servicing in Market Harborough",
   "description": "Riverside Cycles repairs and services bikes of every kind. Bring your bike in before 10 and take it home the same day.",
-  "logo": "",
-  "share_image": "",
-  "share_image_alt": "",
   "nav": [
-    { "label": "Repairs", "link": "/repairs" },
-    { "label": "Prices", "link": "/prices" },
-    { "label": "About", "link": "/about" },
-    { "label": "News", "link": "/blog" },
-    { "label": "Contact", "link": "/contact" }
+    {
+      "label": "Repairs",
+      "link": "/repairs"
+    },
+    {
+      "label": "Prices",
+      "link": "/prices"
+    },
+    {
+      "label": "About",
+      "link": "/about"
+    },
+    {
+      "label": "News",
+      "link": "/blog"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact"
+    }
   ],
-  "nav_button": { "label": "Ask about a repair", "link": "/contact" },
+  "nav_button": {
+    "label": "Ask about a repair",
+    "link": "/contact"
+  },
   "banner": {
     "show": true,
-    "text": "Closed from Tuesday 22 December 2026. Open again on Saturday 2 January 2027 at 8.",
+    "text": "Test edit from Unremarkable CMS",
     "link_label": "Opening hours",
     "link": "/contact"
   },
@@ -32,31 +47,77 @@
     "region": "Leicestershire",
     "postal_code": "LE16 0AA",
     "country": "GB",
-    "latitude": "",
-    "longitude": "",
     "hours": [
-      { "days": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00" }
-    ],
-    "price_range": ""
+      {
+        "days": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ]
   },
   "social": [
-    { "name": "Instagram", "url": "https://instagram.com/" },
-    { "name": "Facebook", "url": "https://facebook.com/" }
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/"
+    }
   ],
   "footer": {
     "text": "Bike repairs and servicing, with clear prices and explanations.",
     "columns": [
-      { "title": "Services", "links": [ { "label": "Repairs", "link": "/repairs" }, { "label": "Prices", "link": "/prices" } ] },
-      { "title": "About us", "links": [ { "label": "Our team", "link": "/about" }, { "label": "News", "link": "/blog" } ] },
-      { "title": "Legal", "links": [ { "label": "Privacy", "link": "/privacy" }, { "label": "Terms", "link": "/terms" }, { "label": "Accessibility", "link": "/accessibility" } ] }
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Repairs",
+            "link": "/repairs"
+          },
+          {
+            "label": "Prices",
+            "link": "/prices"
+          }
+        ]
+      },
+      {
+        "title": "About us",
+        "links": [
+          {
+            "label": "Our team",
+            "link": "/about"
+          },
+          {
+            "label": "News",
+            "link": "/blog"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility"
+          }
+        ]
+      }
     ]
-  },
-  "forms": {
-    "contact_action": "",
-    "newsletter_action": ""
-  },
-  "analytics": {
-    "goatcounter": ""
   },
   "credit": true
 }
