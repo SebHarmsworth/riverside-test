@@ -136,9 +136,6 @@ main > .section + .section { padding-top: 0; }
 .embed-link, .embed-caption { margin: 12px 0 0; font-size: var(--text-text-sm); line-height: var(--leading-text-sm); }
 .embed-caption { color: var(--text-secondary); }
 
-/* FAQ answers: the framework colours them --muted (#6b7280), which is 4.48:1 on cream, just under 4.5:1.
-   Use the darker secondary text colour until the framework token is fixed (UR-021). */
-.accordion .accordion-body { color: var(--text-secondary); }
 
 /* Long post titles wrap in the breadcrumb instead of running off small screens (UR-021). */
 .breadcrumb { white-space: normal; }

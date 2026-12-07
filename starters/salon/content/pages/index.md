@@ -1,11 +1,11 @@
 ---
-title: Mereford Hair Studio [confirm]
-description: Cuts, colour and styling in Mereford. Ask about an appointment. [confirm]
+title: Mereford Hair Studio
+description: Cuts, colour and styling in Mereford. Ask about an appointment.
 sections:
   - _block: hero
-    eyebrow: Hair appointments in Mereford [confirm]
+    eyebrow: Hair appointments in Mereford
     title: Hair services shaped around your plans
-    text: Ask us about a cut, colour or styling appointment. Tell us what you have in mind and when you are available. [confirm]
+    text: Ask us about a cut, colour or styling appointment. Tell us what you have in mind and when you are available.
     primary:
       label: Ask about an appointment
       link: /contact
@@ -17,17 +17,17 @@ sections:
     image_alt: ""
   - _block: features
     title: Services at the studio
-    intro: Ask about the service that suits your hair and the time you have available. [confirm]
+    intro: Ask about the service that suits your hair and the time you have available.
     columns: "3"
     items:
       - title: Cuts
-        text: Wash, cut and finish appointments for adults and children. [confirm]
+        text: Wash, cut and finish appointments for adults and children.
         colour: plum
       - title: Colour
-        text: Colour consultations and appointments, subject to a patch test where required by the product instructions. [confirm]
+        text: Colour consultations and appointments, subject to a patch test where required by the product instructions.
         colour: coral
       - title: Styling
-        text: Styling for everyday wear and special occasions. Ask us about timing and price. [confirm]
+        text: Styling for everyday wear and special occasions. Ask us about timing and price.
         colour: mustard
   - _block: steps
     title: Ask about an appointment
@@ -35,9 +35,9 @@ sections:
       - title: Tell us what you need
         text: Send an enquiry with the service you are interested in and your preferred dates.
       - title: We reply
-        text: We will confirm availability, timing and price before you decide whether to book. [confirm]
+        text: We will confirm availability, timing and price before you decide whether to book.
       - title: Visit the studio
-        text: We will send the appointment details when your booking is confirmed. [confirm]
+        text: We will send the appointment details when your booking is confirmed.
   - _block: posts
     title: Notes from the studio
     count: 3

@@ -37,7 +37,7 @@ Our website is hosted by [fill in: host, with a link to its privacy information]
 
 We do not collect visitor statistics on this website.
 
-We use GoatCounter to count visits so we can see which pages are useful and improve the website. GoatCounter does not use cookies and does not store IP addresses or full browser details in its database. To avoid counting the same visit twice, it holds the site name, your IP address and browser details in memory for up to eight hours. The statistics we see are totals, such as page views, browser type and approximate location. GoatCounter is hosted in Germany and Finland and operated from Ireland. See GoatCounter's [privacy information](https://www.goatcounter.com/help/privacy). Our lawful basis is [fill in: the basis and why it applies]. You can object to being counted by [fill in: a simple, free way to stop your visits being counted].
+We use GoatCounter to count visits so we can see which pages are useful and improve the website. GoatCounter does not use cookies and does not store IP addresses or full browser details in its database. To avoid counting the same visit twice, it holds the site name, your IP address and browser details in memory for up to eight hours. The statistics we see are totals, such as page views, browser type and approximate location. GoatCounter is hosted in Germany and Finland and operated from Ireland. See GoatCounter's [privacy information](https://www.goatcounter.com/help/privacy). Our lawful basis is [fill in: the basis and why it applies]. You can stop visit counts from this browser using the [visitor statistics choice](#visitor-statistics-choice) at the end of this notice. Your choice is saved in this browser's local storage, not in a cookie. If JavaScript is off, GoatCounter is not loaded and visits are not counted.
 
 ## Cookies and similar technologies
 
@@ -47,9 +47,11 @@ This website does not set cookies. [delete if the site has no map or video] Maps
 
 [delete this paragraph if the site has no video] When you choose **Load video**, the player loads from YouTube's privacy-enhanced service (`youtube-nocookie.com`). YouTube receives your IP address and browser request and may use storage technologies to play the video. [Google's privacy policy](https://policies.google.com/privacy) applies.
 
+[delete this paragraph if no third-party HTML widgets are used] This website includes a widget from [fill in: service name and link to its privacy information]. The provider may receive information such as your IP address and browser details, and may use cookies or similar technologies. Check the provider's information for details.
+
 [delete this paragraph if Buttondown is not used] When you sign up for the newsletter, you go to Buttondown's own pages, which may set cookies. See Buttondown's [cookie information](https://buttondown.com/legal/cookies).
 
-[delete this paragraph if visitor statistics are off] The GoatCounter script reads details such as screen size and the page you came from, but does not store anything in your browser.
+[delete this paragraph if visitor statistics are off] The GoatCounter script reads details such as screen size and the page you came from. If you use the visitor statistics choice at the end of this notice, the site saves your choice in this browser's local storage, not in a cookie. If JavaScript is off or this browser does not allow local storage, the counter is not loaded and visits are not counted.
 
 If we add a service that uses cookies or similar technologies, we will update this notice first and ask for your consent where the law requires it. The ICO explains the [rules on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules) and the [exceptions](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/).
 
@@ -62,6 +64,7 @@ These organisations process information for us, as described above:
 - Buttondown, for the newsletter [delete if not used]
 - GoatCounter, for visitor statistics [delete if not used]
 - Google and YouTube, only when you choose to load a map or video [delete either if not used]
+- [fill in: widget provider], for [fill in: what the widget does] [delete if no third-party HTML widgets are used]
 
 ## How long we keep information
 

@@ -1,27 +1,27 @@
 ---
 title: About
-description: Meet the team at Mereford Hair Studio. Confirm names and details before publishing. [confirm]
+description: "Meet the team at Mereford Hair Studio. [fill in: approved business name and location]."
 sections:
   - _block: media
     title: About the studio
     body: |
-      <p>Mereford Hair Studio is a fictional sample salon. Replace this introduction with the studio's own story, approach and confirmed details before publishing. [confirm]</p><p>Tell clients what to expect during a consultation and how you agree the service and price. [confirm]</p>
+      <p>Mereford Hair Studio offers cuts, colour appointments and everyday styling in a calm, welcoming space. [fill in: the studio's story, approach and verified details].</p><p>A consultation gives you time to talk about the result you want and agree the service and price. [fill in: how consultations work and when a patch test is needed].</p>
     # image: A view of the salon reception or work stations; do not show clients without permission.
     image: ""
     image_alt: ""
     image_side: right
   - _block: team
     title: The team
-    intro: These names and biographies are fictional examples. Replace them with approved details. [confirm]
+    intro: "[fill in: brief approved introduction to the team]"
     people:
-      - name: Alex Sample [confirm]
-        role: Stylist [confirm]
-        bio: Ask Alex about cuts and everyday styling. [confirm]
+      - name: "[fill in: staff name]"
+        role: "[fill in: staff role]"
+        bio: Ask the stylist about cuts and everyday styling.
         # photo: Portrait of Alex Sample against a simple background; use only with permission.
         photo: ""
-      - name: Riley Example [confirm]
-        role: Colour stylist [confirm]
-        bio: Ask Riley about colour consultations and aftercare. [confirm]
+      - name: "[fill in: staff name]"
+        role: "[fill in: staff role]"
+        bio: Ask the colour stylist about consultations and aftercare.
         # photo: Portrait of Riley Example against a simple background; use only with permission.
         photo: ""
 ---

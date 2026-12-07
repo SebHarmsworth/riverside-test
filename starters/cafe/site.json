@@ -1,10 +1,7 @@
 {
-  "name": "The Example Cup Café [confirm business name]",
-  "tagline": "Coffee, breakfast and lunch in Exampleton [confirm business name, location and offer]",
-  "description": "[confirm: describe the café's main menu and opening times]",
-  "logo": "",
-  "share_image": "",
-  "share_image_alt": "",
+  "name": "The Example Cup Café [fill in: business name]",
+  "tagline": "Coffee, breakfast and lunch in Exampleton [fill in: business name, location and offer]",
+  "description": "[fill in: describe the café's main menu and opening times]",
   "nav": [
     {
       "label": "Menu",
@@ -33,31 +30,22 @@
   },
   "banner": {
     "show": false,
-    "text": "[confirm: short notice and the dates it applies]",
+    "text": "[fill in: short notice and the dates it applies]",
     "link_label": "Opening times",
     "link": "/contact"
   },
   "contact": {
-    "email": "hello@examplecup.example [confirm contact email]",
-    "phone": "01234 000000 [confirm contact phone]",
-    "address": "1 Market Square, Exampleton EX0 0EX [confirm business address]",
-    "hours": "[confirm: opening days and hours]"
+    "email": "hello@examplecup.example [fill in: contact email]",
+    "phone": "01234 000000 [fill in: contact phone]",
+    "address": "1 Market Square, Exampleton EX0 0EX [fill in: business address]",
+    "hours": "[fill in: opening days and hours]"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
-    "street_address": "",
-    "locality": "",
-    "region": "",
-    "postal_code": "",
-    "country": "GB",
-    "latitude": "",
-    "longitude": "",
-    "hours": [],
-    "price_range": ""
+    "country": "GB"
   },
-  "social": [],
   "footer": {
-    "text": "Coffee and lunch in Exampleton. [confirm business name, location and offer]",
+    "text": "Coffee and lunch in Exampleton. [fill in: business name, location and offer]",
     "columns": [
       {
         "title": "Visit",
@@ -95,17 +83,14 @@
           {
             "label": "Terms",
             "link": "/terms"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility"
           }
         ]
       }
     ]
-  },
-  "forms": {
-    "contact_action": "",
-    "newsletter_action": ""
-  },
-  "analytics": {
-    "goatcounter": ""
   },
   "credit": true
 }

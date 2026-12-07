@@ -92,7 +92,8 @@ if (gcSetting && !goatcounter) {
         button.hidden = false;
         button.disabled = false;
         button.setAttribute("aria-checked", String(!isOptedOut));
-        button.textContent = "Count visits from this browser";
+        const state = button.querySelector("[data-goatcounter-state]");
+        if (state) state.textContent = isOptedOut ? ": off" : ": on";
         status.textContent = message || (isOptedOut
           ? "Visits from this browser are not counted."
           : "Visits from this browser may be counted.");
@@ -198,14 +199,13 @@ if (gcSetting && !goatcounter) {
         <div class="container is-measure content">
           <h2 id="visitor-statistics-choice">Your visitor statistics choice</h2>
           <p>Use this control to stop or allow visit counts from this browser. Your choice is saved in this browser's local storage, not in a cookie.</p>
-          <p id="goatcounter-optout-status" role="status" aria-live="polite">Checking whether this browser can save your choice.</p>
-          <button class="button is-primary" type="button" data-goatcounter-toggle role="switch" aria-checked="true" hidden>Count visits from this browser</button>
+          <p id="goatcounter-optout-status" role="status" aria-live="polite"></p>
+          <button class="button is-primary goatcounter-toggle" type="button" data-goatcounter-toggle role="switch" aria-checked="true" hidden>Count visits from this browser<span data-goatcounter-state aria-hidden="true">: on</span></button>
           <noscript><p>JavaScript is off, so GoatCounter is not loaded and visits are not counted. Turn on JavaScript to use this control.</p></noscript>
         </div>
       </section>
     )}
   </main>
-
   <footer class="site-foot">
     <div class="container">
       <div class="columns is-8">

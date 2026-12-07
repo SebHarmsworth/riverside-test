@@ -19,11 +19,12 @@ import Newsletter from "./sections/Newsletter.astro";
 import Posts from "./sections/Posts.astro";
 import Map from "./sections/Map.astro";
 import Video from "./sections/Video.astro";
+import Html from "./sections/Html.astro";
 
 const components = {
   hero: Hero, features: Features, steps: Steps, text: Text, media: Media, pricing: Pricing,
   team: Team, testimonials: Testimonials, faq: Faq, cta: Cta, stats: Stats, logos: Logos,
-  contact: Contact, newsletter: Newsletter, posts: Posts, map: Map, video: Video,
+  contact: Contact, newsletter: Newsletter, posts: Posts, map: Map, video: Video, html: Html,
 } as const;
 
 interface Props { block: S; index: number }

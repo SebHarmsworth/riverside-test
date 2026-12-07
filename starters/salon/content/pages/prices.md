@@ -1,45 +1,45 @@
 ---
 title: Prices
-description: Example hair service prices. Confirm the current menu before publishing. [confirm]
+description: "Prices for cuts, colour and styling at Mereford Hair Studio. [fill in: current menu and business name]."
 sections:
   - _block: pricing
     title: Service prices
-    intro: These example prices are placeholders. Confirm the menu, what each service includes and any starting-price conditions. [confirm]
+    intro: "[fill in: current service menu, inclusions and any starting-price conditions]"
     plans:
       - name: Cut and finish
-        price: £[confirm]
-        description: Consultation, cut and finish. Confirm what is included and appointment length. [confirm]
+        price: "£[fill in: price]"
+        description: "Consultation, cut and finish. [fill in: inclusions and appointment length]."
         features:
-          - "Short hair: £[confirm]"
-          - "Medium hair: £[confirm]"
-          - "Long hair: £[confirm]"
+          - "Short hair: £[fill in: price]"
+          - "Medium hair: £[fill in: price]"
+          - "Long hair: £[fill in: price]"
         button:
           label: Ask about a cut
           link: /contact
       - name: Colour appointment
-        price: £[confirm]
+        price: "£[fill in: price]"
         period: starting price
-        description: Final price depends on the service and consultation. Confirm the pricing method before publishing. [confirm]
+        description: "Final price depends on the service and consultation. [fill in: how the final price is agreed]."
         highlight: true
         features:
-          - "Consultation: £[confirm]"
-          - "Colour service: £[confirm]"
-          - "Finish: £[confirm]"
+          - "Consultation: £[fill in: price]"
+          - "Colour service: £[fill in: price]"
+          - "Finish: £[fill in: price]"
         button:
           label: Ask about colour
           link: /contact
       - name: Styling
-        price: £[confirm]
-        description: Example price for a styling appointment. Confirm service and price. [confirm]
+        price: "£[fill in: price]"
+        description: "A wash and blow-dry, or styling for an occasion. [fill in: service and current price]."
         features:
-          - "Blow-dry: £[confirm]"
-          - "Occasion styling: £[confirm]"
+          - "Blow-dry: £[fill in: price]"
+          - "Occasion styling: £[fill in: price]"
         button:
           label: Ask about styling
           link: /contact
   - _block: text
     title: Before you book
     body: |
-      <p>Prices and appointment times depend on the service. Contact the studio for a current quote before booking. [confirm]</p>
+      <p>Prices and appointment times depend on the service. Contact the studio for a current quote before booking.</p>
     width: narrow
 ---

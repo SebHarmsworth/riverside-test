@@ -2,6 +2,7 @@
 //   npm run starter              lists the starters
 //   npm run starter -- cafe      replaces src/content and src/data/site.json with starters/cafe
 //   npm run starter -- cafe --force   does it even if the current content isn't an unchanged starter
+//   npm run starter -- cafe --remove-starters   loads the starter, then removes starters/
 // No dependencies: Node's own fs and path only.
 import { cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -14,7 +15,13 @@ const siteJson = join(root, "src", "data", "site.json");
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
+const removeStarters = args.includes("--remove-starters");
 const name = args.find((a) => !a.startsWith("--"));
+
+if (!existsSync(startersDir)) {
+  console.error("There's no starters/ folder: it was removed when this site's starter was chosen. Nothing was changed.");
+  process.exit(1);
+}
 
 const starters = readdirSync(startersDir)
   .filter((d) => statSync(join(startersDir, d)).isDirectory())
@@ -69,11 +76,25 @@ if (!current && !force) {
 }
 
 if (current === name) {
-  console.log(`The ${name} starter is already in use. Nothing to change.`);
+  if (removeStarters) {
+    rmSync(startersDir, { recursive: true });
+    console.log(
+      `The ${name} starter is already in use. Removed starters/. A customer site should be left without this folder.`,
+    );
+  } else {
+    console.log(`The ${name} starter is already in use. Nothing to change.`);
+  }
   process.exit(0);
 }
 
 rmSync(contentDir, { recursive: true, force: true });
 cpSync(join(startersDir, name, "content"), contentDir, { recursive: true });
 cpSync(join(startersDir, name, "site.json"), siteJson);
-console.log(`Now using the ${name} starter. Search the content for [confirm] to find what to replace.`);
+if (removeStarters) {
+  rmSync(startersDir, { recursive: true });
+  console.log(
+    `Now using the ${name} starter. Removed starters/. A customer site should be left without this folder.`,
+  );
+} else {
+  console.log(`Now using the ${name} starter. Search the content for [fill in, [delete and [keep one to find what to replace.`);
+}

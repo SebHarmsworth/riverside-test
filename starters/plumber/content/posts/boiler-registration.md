@@ -1,8 +1,8 @@
 ---
-title: Checking registration before gas work [confirm title]
-description: How to check a contractor's registration before arranging gas work. [confirm guidance and wording with the appropriate official source.]
+title: "Checking registration before gas work [fill in: title]"
+description: "How to check a contractor's registration before arranging gas work. [fill in: guidance and wording with the appropriate official source.]"
 date: 2026-05-12
-author: Alex Example [confirm author]
+author: "Alex Example [fill in: author]"
 # image: Engineer holding a registration card beside a boiler; all personal details obscured.
 image: ""
 image_alt: ""
@@ -12,4 +12,4 @@ Anyone who works on gas appliances for you must be on the [Gas Safe Register](ht
 
 The back of the ID card lists the types of gas work the engineer is qualified to do. Check that it covers your job.
 
-Merefield Plumbing &amp; Heating’s registration number is [confirm: business registration number].
+Merefield Plumbing &amp; Heating’s registration number is [fill in: business registration number].

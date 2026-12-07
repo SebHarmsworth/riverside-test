@@ -1,10 +1,7 @@
 {
-  "name": "Merefield Plumbing & Heating [confirm business name]",
-  "tagline": "Plumbing and heating work in Fableford [confirm area]",
-  "description": "Plumbing and heating services in Fableford and nearby areas. [confirm services, locations and wording before publishing.]",
-  "logo": "",
-  "share_image": "",
-  "share_image_alt": "",
+  "name": "Merefield Plumbing & Heating [fill in: business name]",
+  "tagline": "Plumbing and heating work in Fableford [fill in: area]",
+  "description": "Plumbing and heating services in Fableford and nearby areas. [fill in: services, locations and wording before publishing.]",
   "nav": [
     {
       "label": "Services",
@@ -32,32 +29,20 @@
     "link": "/contact"
   },
   "banner": {
-    "show": false,
-    "text": "",
-    "link_label": "",
-    "link": ""
+    "show": false
   },
   "contact": {
     "email": "hello@merefield-plumbing.example",
     "phone": "01234 000000",
-    "address": "1 Example Street, Fableford, AB1 2CD [confirm address]",
-    "hours": "[confirm opening hours and emergency availability]"
+    "address": "1 Example Street, Fableford, AB1 2CD [fill in: address]",
+    "hours": "[fill in: opening hours and emergency availability]"
   },
   "business": {
     "type": "Plumber",
-    "street_address": "",
-    "locality": "",
-    "region": "",
-    "postal_code": "",
-    "country": "GB",
-    "latitude": "",
-    "longitude": "",
-    "hours": [],
-    "price_range": ""
+    "country": "GB"
   },
-  "social": [],
   "footer": {
-    "text": "Plumbing and heating work, explained before it starts. [confirm this describes the business]",
+    "text": "Plumbing and heating work, explained before it starts. [fill in: this describes the business]",
     "columns": [
       {
         "title": "Services",
@@ -95,17 +80,14 @@
           {
             "label": "Terms",
             "link": "/terms"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility"
           }
         ]
       }
     ]
-  },
-  "forms": {
-    "contact_action": "",
-    "newsletter_action": ""
-  },
-  "analytics": {
-    "goatcounter": ""
   },
   "credit": true
 }

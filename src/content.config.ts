@@ -46,6 +46,8 @@ const section = z.discriminatedUnion("_block", [
   z.object({ _block: z.literal("video"), title: z.string().optional(),
     video: z.string().refine((v) => !!youtubeId(v), "Video: use a YouTube address, such as https://www.youtube.com/watch?v=…, or the video ID."),
     caption: z.string().optional() }),
+  z.object({ _block: z.literal("html"), html: z.string().min(1), heading: z.string().optional(),
+    width: z.enum(["narrow", "normal"]).optional() }),
 ]);
 
 const pages = defineCollection({

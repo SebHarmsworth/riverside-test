@@ -5,7 +5,7 @@ description: Terms for using this website.
 
 Last updated: [fill in: date these terms were checked]
 
-These terms explain how you may use this website. They do not set the terms for buying goods or services from us. Our sales or service terms are available at [fill in: link or how customers can get them].
+These terms explain how you may use this website. They do not set the terms for buying goods or services from us. [delete this sentence if the business has no separate terms of sale or service] If we have separate terms for sales or services, read them here: [fill in: link to the business's terms of sale or service].
 
 ## Who we are
 
@@ -25,10 +25,12 @@ This website may link to websites operated by other organisations. We do not con
 
 ## Liability
 
-Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015, including sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any further limit of liability for this website, checked by a legal adviser, or delete]
+Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted), including [sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2) and [section 57 on services](https://www.legislation.gov.uk/ukpga/2015/15/section/57), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any further limit of liability for this website, checked by a legal adviser, or delete]
 
 ## Law and courts
 
 These website terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, local consumer protections may affect how these terms apply. Nothing here takes away rights that cannot lawfully be excluded.
 
 _These terms were made from a template. They are not legal advice._
+
+[fill in: Before completing this page, read Business Companion's [unfair contract terms guidance](https://www.businesscompanion.info/en/quick-guides/consumer-contracts/unfair-contract-terms).]

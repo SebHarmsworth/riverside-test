@@ -1,6 +1,6 @@
 # Unremarkable site kit
 
-A starter for small-business brochure websites. Astro builds static pages from Markdown and JSON, the Unremarkable framework (our Bulma theme) styles them, the customer's chosen host publishes them (a GitHub Pages workflow is included), and clients edit content in Unremarkable CMS (Pages CMS, run locally).
+A starter for small-business brochure websites. Astro builds static pages from Markdown and JSON, the Unremarkable framework (our Bulma theme) styles them, the customer's chosen host handles publishing (a GitHub Pages workflow is included), and clients edit content in Unremarkable CMS (our renamed Pages CMS, run locally).
 
 There are no logins, databases or servers on the site itself.
 
@@ -12,7 +12,7 @@ There are no logins, databases or servers on the site itself.
 | `src/content/posts/*.md`       | News posts, listed at `/blog`.                                                                                                                            |
 | `starters/`                    | Sample content for a bike shop, café, salon and plumber. `npm run starter` swaps one into `src/` (see [Starter content](#starter-content)).               |
 | `src/data/site.json`           | Site settings: name, menu, banner, contact details, business details for search, sharing image, footer, social links, form addresses, visitor statistics. |
-| `src/components/sections/`     | One component per section type (17 of them).                                                                                                              |
+| `src/components/sections/`     | One component per section type (18 of them).                                                                                                              |
 | `src/content.config.ts`        | The content rules. Astro stops the build if a file breaks them.                                                                                           |
 | `.pages.yml`                   | The Pages CMS editing forms. Field names match `content.config.ts`.                                                                                       |
 | `public/unremarkable/`         | The framework CSS and JS and the icon sprite (`icons/`, Tabler Icons, MIT), copied from `Design System/Code/framework/dist`.                              |
@@ -23,7 +23,7 @@ There are no logins, databases or servers on the site itself.
 
 ### Section types
 
-hero, features, steps, text, media (text and image), pricing, team, testimonials, faq, cta, stats, logos, contact, newsletter, posts, map, video.
+hero, features, steps, text, media (text and image), pricing, team, testimonials, faq, cta, stats, logos, contact, newsletter, posts, map, video, HTML.
 
 To add one: write `src/components/sections/Name.astro`, register it in `src/components/Section.astro`, add its schema to `src/content.config.ts` and its fields under `components` in `.pages.yml`.
 
@@ -92,7 +92,7 @@ npm run sync-framework
 
 `starters/` holds sample content for four kinds of business. Each folder has a `content/` folder (pages and posts) and a `site.json`.
 
-| Starter     | Business                                                                    | Pages besides home, about, contact, prices, privacy, terms, thanks and 404 |
+| Starter     | Business                                                                    | Pages besides home, about, contact, prices, privacy, terms, accessibility, thanks and 404 |
 | ----------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | `bike-shop` | Riverside Cycles, the default sample                                        | `repairs`                                                                  |
 | `cafe`      | A café in a market town: menu, opening hours, private hire                  | `services` (menu and private hire)                                         |
@@ -111,9 +111,11 @@ npm run starter -- cafe
 
 replaces `src/content` and `src/data/site.json` with the café starter. It doesn't touch images, styles or code. If the current content doesn't exactly match a starter, it may hold real work, so the script changes nothing and asks for `--force` (`npm run starter -- cafe --force`).
 
-The café, salon and plumber starters are full of `[confirm …]` placeholders: names, addresses, prices, hours, team members, registrations and the whole privacy and terms pages. Search for `[confirm` and replace every one before the site goes live. Never publish a Gas Safe number, qualification, review or price the client hasn't given you. Image fields are empty; a `# image:` comment above each one describes the photo it needs.
+When preparing a customer's website, use `npm run starter -- cafe --remove-starters` (replace `cafe` with the chosen starter). The script loads the starter and then removes the whole `starters/` folder; the customer site should be left without this folder. The same removal happens if that starter is already loaded. If the content safety check fails, nothing is changed or removed unless you explicitly add `--force`.
 
-Edit a starter's files in `starters/` when the sample itself should change, then run `npm run build` and the Pages CMS check with that starter loaded. Load `bike-shop` again before committing so the kit's default sample stays the same.
+The café, salon and plumber starters are full of placeholders in three forms: `[fill in: …]`, `[delete …]` and `[keep one …]`. They cover names, addresses, prices, hours, team members, registrations and the legal pages (all four starters' privacy, terms and accessibility pages have them). Search for `[fill in`, `[delete` and `[keep one` and deal with every one before the site goes live. Never publish a Gas Safe number, qualification, review or price the client hasn't given you. Image fields are empty; a `# image:` comment above each one describes the photo it needs.
+
+Edit a starter's files in `starters/` when the sample itself should change, then run `npm run build` and the Pages CMS check with that starter loaded. Keep `starters/` in the site-kit repository; remove it only from a customer's prepared website with `--remove-starters`.
 
 ## Choosing a host
 
@@ -124,19 +126,18 @@ Where the site is published is the customer's choice, in their own account. We d
 - **GitHub Pages:** included workflow: `.github/workflows/deploy.yml` builds on pushes to `main`. Free GitHub plans require a public repository. GitHub's terms restrict free Pages for running an online business; they do not clearly settle whether an informational local-business brochure site is allowed, so the customer should confirm. [Pages limits and terms](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 - **Vercel:** Hobby is limited to personal or non-commercial use, so it is not a free business-site option. Pro starts at **$20/month** with one deploying seat included, plus usage. [Vercel terms](https://vercel.com/legal/terms) · [Pricing](https://vercel.com/pricing)
 
-For Netlify and Cloudflare Pages, use build command `npm run build` and output folder `dist`. Set `SITE_URL` to the final public address and leave `BASE_PATH` unset. `SITE_URL` is read at build time for canonical links and the contact form's thank-you address; redeploy after changing it. For GitHub Pages, keep the workflow: it reads the site URL and base path from GitHub Pages settings. If switching away from GitHub Pages, delete `.github/workflows/deploy.yml` so it does not also build or publish.
+For Netlify and Cloudflare Pages, use build command `npm run build` and output folder `dist`. Set `SITE_URL` to the final public address and leave `BASE_PATH` unset. `SITE_URL` is read at build time for canonical links and the contact form's thank-you address; redeploy after changing it. Before connecting Netlify or Cloudflare Pages, delete `.github/workflows/deploy.yml` so GitHub does not also build or publish. For GitHub Pages, keep the workflow: it reads the site URL and base path from GitHub Pages settings. After setting a custom domain there, run the workflow once (**Actions → Deploy to GitHub Pages → Run workflow**) so the site uses the new address.
 
 Check each host's current setup and terms before publishing.
 
 ## Client editing with Unremarkable CMS
 
-Clients edit with Unremarkable CMS, our renamed copy of Pages CMS that runs on their own computer (see its README in `../unremarkable-cms`).
+Clients edit with Unremarkable CMS, our renamed copy of Pages CMS that runs on their own computer (see `../unremarkable-cms/README.md`). The CMS is a separate download; the customer uses it to edit an existing website repository.
 
-1. The client installs Node.js and Unremarkable CMS, and runs its GitHub setup once. This registers their own GitHub App; they install it on this repository only.
-2. They run `pnpm start`, sign in with GitHub and open this repository. The editor reads `.pages.yml` and shows Pages, News and Site settings.
-3. Each save is a commit to `main`, and the host republishes the site, usually within a minute or two.
-
-Each editor needs a GitHub account with write access to the repository. The hosted Pages CMS at [app.pagescms.org](https://app.pagescms.org/) reads the same `.pages.yml`, if a client would rather not run anything locally.
+1. Install Node.js 24 and download and unzip Unremarkable CMS.
+2. In the unzipped CMS folder, run `node start.mjs` once. It opens the setup wizard in the browser. The customer registers their own GitHub App and installs it on the website repository.
+3. Sign in with a GitHub account that has write access, select the repository and edit the content described by `.pages.yml`.
+4. Each save commits to the repository. Whether and when the website is rebuilt or published depends on the customer's separate hosting and deployment setup.
 
 Content rules are checked when the site builds. If an edit breaks a rule, the build fails, the live site stays as it was, and the error is in the host's build log (the repository's **Actions** tab on GitHub Pages).
 
@@ -148,7 +149,7 @@ Every content image is drawn by `src/components/Img.astro`: a `<picture>` with `
 
 Pictures added inside rich text (the page or post text) are shown as uploaded.
 
-## Checking the Pages CMS setup
+## Checking the editor configuration
 
 After changing `.pages.yml`, `src/content.config.ts` or the content, run Pages CMS's own checks from the design-system vault:
 

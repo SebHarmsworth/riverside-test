@@ -221,6 +221,18 @@ components:
       - { name: video, type: string, required: true, label: YouTube address, description: "The video's address, such as https://www.youtube.com/watch?v=…, or its ID." }
       - { name: caption, type: text }
 
+  html:
+    type: object
+    label: HTML
+    fields:
+      - { name: heading, type: string, label: Heading }
+      - { name: html, type: code, required: true, label: HTML code, options: { format: html }, description: "Pasted code runs on your live website. Only paste code from a service you trust. A widget may set cookies or collect visitor data: update your privacy notice before you save. If it sets cookies that are not strictly necessary (most maps, videos and social feeds do), visitors must agree first, so use the Map or Video block, which waits for a click." }
+      - name: width
+        type: select
+        default: normal
+        label: Width
+        options: { values: [{ value: narrow, label: Text width }, { value: normal, label: Full width }] }
+
 content:
   - name: pages
     label: Pages
@@ -254,6 +266,7 @@ content:
           - { name: posts, component: posts }
           - { name: map, component: map }
           - { name: video, component: video }
+          - { name: html, component: html }
       - { name: body, type: rich-text, label: Page text, description: Shown after the sections. Use it for long text such as privacy and terms. }
 
   - name: posts
@@ -395,7 +408,7 @@ content:
       - name: analytics
         type: object
         label: Visitor statistics
-        description: Off unless your web developer sets it up. Turning it on needs a line in your privacy notice.
+        description: Off unless your web developer sets it up. Turning it on needs a line in your privacy notice, and the privacy page gives visitors a way to opt out.
         fields:
           - { name: goatcounter, type: string, label: GoatCounter site code, description: "Such as riversidecycles for riversidecycles.goatcounter.com. Leave empty for no statistics." }
       - { name: credit, type: boolean, hidden: true }

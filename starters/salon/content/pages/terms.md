@@ -1,29 +1,40 @@
 ---
-title: Terms
-description: Terms for using the Mereford Hair Studio website. Replace every placeholder before publishing. [confirm]
+title: Website terms
+description: Terms for using the salon website and asking about an appointment.
 ---
+
+Last updated: [fill in: date these terms were checked]
+
+These terms explain how you may use this website. They do not set the full terms for salon services or appointments. [delete this sentence if the business has no separate terms of sale or service] If we have separate terms for sales or services, read them here: [fill in: link to the business's terms of sale or service].
+
+## Who we are
+
+This website is operated by [fill in: legal business name], trading as [fill in: trading name, or delete these words]. You can contact us at [fill in: postal address] or [fill in: email address]. [fill in: company registration number and VAT number, or delete] We give these details as the [Electronic Commerce (EC Directive) Regulations 2002, regulation 6](https://www.legislation.gov.uk/uksi/2002/2013/regulation/6) requires.
+
 ## Using this website
 
-[Describe the website's purpose and any restrictions on its use.] [confirm]
+You may use this website for lawful purposes. Do not use it in a way that harms the website, disrupts its operation or breaks the law. These terms do not remove rights or responsibilities that cannot legally be excluded. The [Consumer Rights Act 2015 contains rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted).
 
-## Appointments and prices
+## Services, prices and consultations
 
-[Explain how enquiries become confirmed appointments, how prices are agreed, and any deposit, cancellation or lateness terms. Do not publish until the salon has approved these terms.] [confirm]
+Service descriptions and prices on this website are a guide until we confirm the current service and price with you. Ask us whether a consultation or patch test is needed before booking a colour or other service. [fill in: explain how the salon confirms service details and prices, including any consultation or patch-test requirements]. This wording does not limit rights you may have under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted).
 
-## Website information
+## Appointments and changes
 
-We aim to keep the information on this site up to date. [Describe how the business handles errors, outdated prices and availability information.] [confirm]
+An appointment enquiry is not a confirmed appointment. We will confirm a time with you. Before you enter a contract for an appointment booked at a distance, we will give you the information required by law.
 
-## Links to other sites
+## Links to other websites
 
-This site may link to other websites. [Explain that their content and privacy practices are managed by their operators, and include any other terms the business approves.] [confirm]
+This website may link to websites operated by other organisations. We do not control those websites or their content. A link is provided for convenience and does not mean we endorse the linked organisation. Check the other website's terms and privacy information before using it.
 
 ## Liability
 
-[Set out the business's approved statement about responsibility for website content and use. Get legal review before adding exclusions or limits.] [confirm]
+Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted), including [sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2) and [section 57 on services](https://www.legislation.gov.uk/ukpga/2015/15/section/57), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any further limit of liability for this website, checked by a legal adviser, or delete]
 
-## Governing law
+## Law and courts
 
-[State the intended governing law and courts after checking where the business operates. England and Wales, Scotland and Northern Ireland have different legal systems; get advice before selecting wording.] [confirm]
+These website terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, local consumer protections may affect how these terms apply. Nothing here takes away rights that cannot lawfully be excluded.
 
-_This is a sample template, not legal advice. Have a suitable adviser check it before publishing._
+_These terms were made from a template. They are not legal advice._
+
+[fill in: Before completing this page, read Business Companion's [distance sales guidance](https://www.businesscompanion.info/en/quick-guides/consumer-contracts/consumer-contracts-distance-sales) and [unfair contract terms guidance](https://www.businesscompanion.info/en/quick-guides/consumer-contracts/unfair-contract-terms).]

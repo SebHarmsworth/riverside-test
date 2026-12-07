@@ -1,34 +1,42 @@
 ---
-title: Terms
-description: Terms for using this website and arranging work with [confirm legal business name].
+title: Website terms
+description: Terms for using the plumbing and heating website and arranging a visit.
 ---
+
+Last updated: [fill in: date these terms were checked]
+
+These terms explain how you may use this website. They do not set the full terms for plumbing or heating work. [delete this sentence if the business has no separate terms of sale or service] If we have separate terms for sales or services, read them here: [fill in: link to the business's terms of sale or service].
+
+## Who we are
+
+This website is operated by [fill in: legal business name], trading as [fill in: trading name, or delete these words]. You can contact us at [fill in: postal address] or [fill in: email address]. [fill in: company registration number and VAT number, or delete] We give these details as the [Electronic Commerce (EC Directive) Regulations 2002, regulation 6](https://www.legislation.gov.uk/uksi/2002/2013/regulation/6) requires.
 
 ## Using this website
 
-[confirm any rules that apply to use of the website and the information shown here.]
+You may use this website for lawful purposes. Do not use it in a way that harms the website, disrupts its operation or breaks the law. These terms do not remove rights or responsibilities that cannot legally be excluded. The [Consumer Rights Act 2015 contains rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted).
 
-## Information on this site
+## Service descriptions and estimates
 
-We take care to keep service descriptions and prices accurate. [confirm a process for checking and updating this information.] Information on this site is general and is not a substitute for an inspection or a written quote for a specific job. [confirm this limitation reflects the business's service process.]
+Service areas, qualifications and prices shown here may change. Information on this website is general and is not an inspection or a quote for a particular job. A quote or estimate is provided after we understand the work needed. [fill in: explain how the business responds to quote enquiries]. This wording does not limit rights you may have under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted).
 
-## Quotes and work
+## Home visits and appointments
 
-[confirm how quotes are prepared, when they expire, how changes to work are agreed, how parts and call-out charges are priced, and when payment is due.]
+A request sent through this website is an enquiry, not an agreement to start work. We will discuss the work and provide information before any contract is made. [fill in: enquiry process and service area]. We will agree the work and price with you before work starts.
 
-## Appointments and cancellations
+[delete this paragraph if no gas work is offered] Gas work must only be carried out by an appropriately registered engineer. [fill in: verified Gas Safe registration and how customers can check the engineer’s ID card].
 
-[confirm how appointments are booked, changed and cancelled, including any notice period or charge.]
+## Links to other websites
 
-## Guarantees and liability
+This website may link to websites operated by other organisations. We do not control those websites or their content. A link is provided for convenience and does not mean we endorse the linked organisation. Check the other website's terms and privacy information before using it.
 
-[confirm any workmanship or parts guarantee and its limits. Do not add terms that reduce statutory consumer rights. Have a solicitor check any liability wording.]
+## Liability
 
-## External links
+Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted), including [sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2) and [section 57 on services](https://www.legislation.gov.uk/ukpga/2015/15/section/57), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any website-specific liability wording checked by a legal adviser, or delete]
 
-This website may link to other websites. [confirm the business's approach to external links and whether any are maintained or endorsed.]
+## Law and courts
 
-## Governing law
+These website terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, local consumer protections may affect how these terms apply. Nothing here takes away rights that cannot lawfully be excluded.
 
-[confirm the appropriate governing law and courts for the business and its customers. Do not use an England and Wales clause without checking whether the business serves customers in Scotland or Northern Ireland and what consumer protections apply.]
+_These terms were made from a template. They are not legal advice._
 
-_This is a template, not legal advice. Complete every [confirm] item and obtain appropriate review before publishing._
+[fill in: Before completing this page, read Business Companion's [off-premises sales guidance](https://www.businesscompanion.info/en/quick-guides/consumer-contracts/consumer-contracts-off-premises-sales) and [unfair contract terms guidance](https://www.businesscompanion.info/en/quick-guides/consumer-contracts/unfair-contract-terms).]
