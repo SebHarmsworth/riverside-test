@@ -31,7 +31,7 @@ Our website is hosted by [fill in: host, with a link to its privacy information]
 
 ## Visitor statistics
 
-[keep one of the next two paragraphs and delete the other]
+[keep one of the next two paragraphs and delete the other: keep the first if "GoatCounter site code" under Site settings, Visitor statistics is empty, or the second if it is filled in]
 
 We do not collect visitor statistics on this website.
 
