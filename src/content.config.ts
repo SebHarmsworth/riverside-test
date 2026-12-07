@@ -21,7 +21,7 @@ const section = z.discriminatedUnion("_block", [
   z.object({ _block: z.literal("media"), title: z.string().optional(), body: z.string().optional(),
     image: z.string().optional(), image_alt: z.string().optional(), image_side: z.enum(["left", "right"]).optional(), button: link }),
   z.object({ _block: z.literal("pricing"), title: z.string().optional(), intro: z.string().optional(),
-    plans: z.array(z.object({ name: z.string(), price: z.string(), period: z.string().optional(), description: z.string().optional(),
+    plans: z.array(z.object({ name: z.string(), subtitle: z.string().optional(), price: z.string(), period: z.string().optional(), description: z.string().optional(),
       features: z.array(z.string()).default([]), button: link, highlight: z.boolean().optional() })).default([]) }),
   z.object({ _block: z.literal("team"), title: z.string().optional(), intro: z.string().optional(),
     people: z.array(z.object({ name: z.string(), role: z.string().optional(), bio: z.string().optional(),

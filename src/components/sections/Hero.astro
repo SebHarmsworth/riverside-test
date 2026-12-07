@@ -15,7 +15,7 @@ const Tag = first ? "h1" : "h2";
         {(primary?.label || secondary?.label) && (
           <div class="buttons">
             <Button {...primary} kind={style === "ink" ? "inverse" : "primary"} />
-            <Button {...secondary} kind="outline" />
+            <Button {...secondary} kind="outline" class="hero-outline" />
           </div>
         )}
       </div>

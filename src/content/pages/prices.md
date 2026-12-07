@@ -17,6 +17,7 @@ sections:
           label: Ask about a safety check
           link: /contact
       - name: Standard service
+        subtitle: For regular rides
         price: £60
         description: Once a year for bikes ridden most weeks.
         highlight: true

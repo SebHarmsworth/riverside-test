@@ -11,7 +11,8 @@ const Item = first ? "h2" : "h3";
       {plans.map((plan: any) => (
         <div class="column">
           <div class:list={["plan", { "is-highlight": plan.highlight }]}>
-            <Item class="plan-name">{plan.name}{plan.highlight && <span class="tag is-warning">For regular rides</span>}</Item>
+            <Item class="plan-name">{plan.name}</Item>
+            {plan.subtitle && <p class="plan-text">{plan.subtitle}</p>}
             <p class="plan-price">{plan.price}{plan.period && <span class="plan-period"> {plan.period}</span>}</p>
             {plan.description && <p class="plan-text">{plan.description}</p>}
             {plan.features?.length > 0 && (

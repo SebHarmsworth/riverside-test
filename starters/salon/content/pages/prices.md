@@ -17,6 +17,7 @@ sections:
           label: Ask about a cut
           link: /contact
       - name: Colour appointment
+        subtitle: For a refresh or a new shade
         price: "£[fill in: price]"
         period: starting price
         description: "Final price depends on the service and consultation. [fill in: how the final price is agreed]."

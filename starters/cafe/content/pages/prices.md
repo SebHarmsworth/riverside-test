@@ -15,6 +15,7 @@ sections:
           label: Ask about the menu
           link: /contact
       - name: "Soup and bread"
+        subtitle: Changes with the season
         price: "£[fill in: current price including VAT and any compulsory charges]"
         description: "Soup of the day with crusty bread and butter. [fill in: actual dish and included items]"
         features:

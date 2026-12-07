@@ -100,6 +100,7 @@ components:
         list: { collapsible: { collapsed: true, summary: "{name}: {price}" } }
         fields:
           - { name: name, type: string, required: true }
+          - { name: subtitle, type: string, label: Subtitle }
           - { name: price, type: string, required: true, description: "Include the currency, such as £60." }
           - { name: period, type: string, description: "Optional, such as per month." }
           - { name: description, type: text }

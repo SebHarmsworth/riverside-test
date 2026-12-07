@@ -16,6 +16,7 @@ sections:
           label: Ask about a plumbing visit
           link: /contact
       - name: Boiler service
+        subtitle: Annual maintenance
         price: "[fill in: price]"
         description: "An annual service for a gas boiler, with a record of the checks made. [fill in: eligible makes, scope and qualifications]"
         features:
